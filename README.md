@@ -14,6 +14,7 @@ estimate of when the first fusion plant connects to the grid.
 
 | Issue | Page |
 |---|---|
+| November 2026 · Issue 5 | `nov2026.html` |
 | October 2026 · Issue 4 | `oct2026.html` |
 | September 2026 · Issue 3 | `sep2026.html` |
 | August 2026 · Issue 2 | `aug2026.html` |
@@ -24,7 +25,7 @@ estimate of when the first fusion plant connects to the grid.
 A score changes only on a new physical demonstration or an institutional decision with
 legal effect. Announcements, simulations, design papers and single funding rounds don't
 move scores. Private Investment moves on capital with legal effect (a plant's financial
-close, a binding power purchase agreement, an enacted public appropriation) or when the
+close, a binding power purchase agreement, public money formally awarded to named companies from an enacted budget) or when the
 Fusion Industry Association's annual cumulative total crosses into a new band. Each issue
 explains every score, lists its sources, and keeps a log of corrections.
 
